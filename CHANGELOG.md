@@ -2,6 +2,13 @@
 
 Releases before 0.2.4 are listed on the [releases page](https://github.com/handsomefox/win-toolkit/releases).
 
+## 0.5.1
+
+- Update the libraries that handle dates, unpack app updates, and read web addresses, along with
+  smaller dependencies. The web address library update clears a security advisory,
+  RUSTSEC-2026-0592.
+- Build with Rust 1.100.1.
+
 ## 0.5.0
 
 - Opening Windows Toolkit while it is already open brings the open window to the front instead of
