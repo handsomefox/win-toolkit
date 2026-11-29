@@ -270,7 +270,7 @@ const MAX_RUN_LOGS: usize = 50;
 const RUN_STAMP: &str = "%Y%m%d-%H%M%S";
 
 fn output_path(operation_id: &str) -> Option<PathBuf> {
-    let stamp = jiff::Zoned::now().strftime(RUN_STAMP).to_string();
+    let stamp = jiff::ZonedDateTime::now().strftime(RUN_STAMP).to_string();
     toolkit_platform::runs_dir().map(|dir| dir.join(format!("{operation_id}-{stamp}.log")))
 }
 
