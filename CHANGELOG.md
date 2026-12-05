@@ -2,6 +2,10 @@
 
 Releases before 0.2.4 are listed on the [releases page](https://github.com/handsomefox/win-toolkit/releases).
 
+## 0.5.2
+
+- Update the library that handles dates.
+
 ## 0.5.1
 
 - Update the libraries that handle dates, unpack app updates, and read web addresses, along with

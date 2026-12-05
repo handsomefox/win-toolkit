@@ -18,8 +18,8 @@ app-diagnostics.workspace = true
 app-instance.workspace = true
 app-update.workspace = true
 app-update-ui.workspace = true
-toolkit-core = { version = "=0.5.1", path = "../toolkit-core" }
-toolkit-platform = { version = "=0.5.1", path = "../toolkit-platform" }
+toolkit-core = { version = "=0.5.2", path = "../toolkit-core" }
+toolkit-platform = { version = "=0.5.2", path = "../toolkit-platform" }
 crossbeam-channel.workspace = true
 eframe.workspace = true
 egui_extras.workspace = true

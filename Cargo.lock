@@ -3213,7 +3213,7 @@ checksum = "009dbb7700f11c55ef83aebbe4c0e9cf1f1ac0844bd8d6f00dc38f302026e13a"
 
 [[package]]
 name = "toolkit-app"
-version = "0.5.1"
+version = "0.5.2"
 dependencies = [
  "app-diagnostics",
  "app-instance",
@@ -3233,11 +3233,11 @@ dependencies = [
 
 [[package]]
 name = "toolkit-core"
-version = "0.5.1"
+version = "0.5.2"
 
 [[package]]
 name = "toolkit-platform"
-version = "0.5.1"
+version = "0.5.2"
 dependencies = [
  "app-elevation",
  "app-folders",
