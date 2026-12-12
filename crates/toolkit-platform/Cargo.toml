@@ -16,7 +16,7 @@ toolkit-core = { version = "=0.5.2", path = "../toolkit-core" }
 thiserror.workspace = true
 
 [target."cfg(windows)".dependencies]
-windows = { version = "=0.62.2", features = [
+windows = { version = "=0.101.0", features = [
     "Win32_Foundation",
     "Win32_Storage_FileSystem",
     "Win32_System_Com",
