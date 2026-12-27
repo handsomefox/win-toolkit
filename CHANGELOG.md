@@ -2,6 +2,12 @@
 
 Releases before 0.2.4 are listed on the [releases page](https://github.com/handsomefox/win-toolkit/releases).
 
+## 0.5.3
+
+- Update the libraries that read JSON, handle dates, and call Windows, along with smaller
+  dependencies. The JSON library update clears three security advisories: RUSTSEC-2026-0649,
+  RUSTSEC-2026-0650, and RUSTSEC-2026-0659.
+
 ## 0.5.2
 
 - Update the library that handles dates.
