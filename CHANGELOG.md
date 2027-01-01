@@ -2,6 +2,12 @@
 
 Releases before 0.2.4 are listed on the [releases page](https://github.com/handsomefox/win-toolkit/releases).
 
+## 0.5.4
+
+- Use the app's Windows manifest, which earlier builds stored under a name that Windows ignores. It
+  lets the app open paths longer than 260 characters on systems that allow them.
+- Update the libraries that draw the window and call Windows, along with smaller dependencies.
+
 ## 0.5.3
 
 - Update the libraries that read JSON, handle dates, and call Windows, along with smaller
